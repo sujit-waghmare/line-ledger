@@ -230,7 +230,6 @@ On start, the plugin wraps `dispatchTransactions` on the active `EditorView` (`e
 ├── plugin.json     Acode manifest
 ├── icon.png        plugin icon (128 x 128)
 ├── readme.md       shown inside Acode's plugin page
-└── README.md       this document
 ```
 
 ## Privacy
@@ -288,5 +287,5 @@ Issues and pull requests are welcome. For a bug report, please include your Acod
 Released under the MIT License. Add a `LICENSE` file to the repository root before publishing.
 
 ---
-
+![Sujit Waghmare](https://avatars.githubusercontent.com/u/249548814?v=4&size=64)
 Created by [Sujit Waghmare](https://github.com/sujit-waghmare).
