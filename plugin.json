@@ -1,0 +1,14 @@
+{
+  "id": "com.sujitwaghmare.line-ledger",
+  "name": "Line Ledger",
+  "main": "main.js",
+  "version": "1.0.0",
+  "readme": "readme.md",
+  "icon": "icon.png",
+  "files": [],
+  "minVersionCode": 290,
+  "author": {
+    "name": "Sujit Waghmare",
+    "github": "sujit-waghmare"
+  }
+}
